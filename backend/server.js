@@ -15,11 +15,13 @@ app.use(express.json());
 app.use(
   cors({
     origin: [
-      'http://localhost:5173',
-      process.env.CLIENT_URL,
-      'https://smart-task-manager-git-main-s-karuppannans-projects.vercel.app',
-      'https://smart-task-manager-7sgsmh0i7-s-karuppannans-projects.vercel.app',
-    ],
+    'http://localhost:5173',
+    'https://localhost',
+    'capacitor://localhost',
+  process.env.CLIENT_URL,
+  'https://smart-task-manager-git-main-s-karuppannans-projects.vercel.app',
+  'https://smart-task-manager-7sgsmh0i7-s-karuppannans-projects.vercel.app',
+],
     credentials: true,
     methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
     allowedHeaders: ['Content-Type', 'Authorization'],
